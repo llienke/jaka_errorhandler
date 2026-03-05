@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jaka_errorhandler"
+version = "1.0.0"
+description = "Thread-safe error handler with strategy dispatch, built on jaka_logger"
+readme = "README.md"
+requires-python = ">=3.5"
+license = {file = "LICENSE"}
+authors = [
+    {name = "Lars Lienke"}
+]
+keywords = ["error-handling", "robotics", "jaka", "logging", "thread-safe"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Software Development :: Libraries",
+    "Intended Audience :: Developers",
+]
+dependencies = [
+    "jaka_logger @ git+https://github.com/llienke/jaka_logger.git@v1.1.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/llienke/jaka_errorhandler"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["jaka_error_handler*"]
